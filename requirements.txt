@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+requests
+firebase-admin
+pyrebase4
+streamlit
+python-multipart
